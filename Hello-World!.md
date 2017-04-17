@@ -1,1 +1,1 @@
-Blog home for game development.
+Home blog for game development.
