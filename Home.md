@@ -1,1 +1,1 @@
-Welcome to the Blog wiki!
+Blog home for game development.
